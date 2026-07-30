@@ -29,7 +29,7 @@ The PRO subscription unlocks essential features for serious users, including:
 - Higher bandwidth and API [rate limits](./rate-limits)
 - Included credits for [Inference Providers](/docs/inference-providers/)
 - Higher tier for ZeroGPU Spaces usage, and pay-as-you-go quota extension
-- Ability to create ZeroGPU Spaces and use Dev Mode
+- Ability to create Gradio and Docker Spaces running on compute, host up to 10 ZeroGPU Spaces, and use Dev Mode
 - Ability to publish Social Posts and Community Blogs
 - Leverage the [Data Studio](./data-studio) on private datasets
 
@@ -56,7 +56,7 @@ See the full pricing tiers at [huggingface.co/pricing](https://huggingface.co/pr
 
 We also directly provide compute services with [Spaces](./spaces), [Inference Endpoints](https://huggingface.co/docs/inference-endpoints/index) and [Inference Providers](https://huggingface.co/docs/inference-providers/index).
 
-While most of our compute services have a comprehensive free tier, users and organizations can pay to access more powerful hardware accelerators.
+While several of our compute services have a free tier, users and organizations can pay to access more powerful hardware accelerators.
 
 The billing for our compute services is usage-based, meaning you only pay for what you use. You can monitor your usage at any time from your billing dashboard, located in your user's or organization's settings menu.
 
@@ -78,31 +78,6 @@ You can add a credit card to your account from your billing settings.
 <div class="flex justify-center">
 	<img class="block dark:hidden" src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/billing/payment-method-light.png"/>
 	<img class="hidden dark:block" src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/billing/payment-method-dark.png"/>
-</div>
-
-
-### Billing thresholds & Invoicing
-
-When using credit cards as a payment method, you'll be billed for the Hugging Face compute usage each time the accrued usage goes above a billing threshold for your user or organization.
-
-On the 1st of every month, Hugging Face edits an invoice for usage accrued during the prior month. Any usage that has yet to be charged will be charged at that time.
-
-For example, if your billing threshold is set at $100.00, and you incur $254.00 of usage during a given month, your credit card will be charged a total of three times during the month:
-- Once for usage between $0 and $100: $100
-- Once for usage between $100 and $200: $100
-- Once at the end of the month for the remaining $54: $54  
-
-Note: this will be detailed in your monthly invoice.
-
-<div class="flex justify-center">
-	<img class="block" src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/billing/explain-threshold.png "/>
-</div>
-
-You can view invoices and receipts for the last 3 months in your billing dashboard.
-
-<div class="flex justify-center">
-	<img class="block dark:hidden" src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/billing/threshold-payments-light.png "/>
-	<img class="hidden dark:block" src="https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/hub/billing/threshold-payments-dark.png"/>
 </div>
 
 ## Cloud providers partnerships
@@ -140,7 +115,7 @@ A. Please ensure the card supports 3D-secure authentication and is properly co
 
 **Q. How can I add my tax ID or update the billing details?**
 
-A. Email billing@huggingface.co and we can help!
+A. When adding or updating a card at https://huggingface.co/settings/billing/payment, check the **Additional invoicing information (optional)** box. You can then provide a **Business name** and **Invoicing details** (e.g. tax ID, PO number, or company registration number), which will appear on your invoices. If you need further help, email billing@huggingface.co.
 
 **Q. I was just billed for the PRO/Team subscription a few days ago. Why did you charge me again?**
 

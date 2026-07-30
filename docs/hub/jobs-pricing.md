@@ -48,12 +48,26 @@ Jobs are billed per minute based on the hardware used. Below are the available h
 | 2x Nvidia H200         | 46 vCPU       | 512 GB       | 282 GB          | 6000 GB               | $10.00            |
 | 4x Nvidia H200         | 92 vCPU       | 1024 GB      | 564 GB          | 12000 GB              | $20.00            |
 | 8x Nvidia H200         | 184 vCPU      | 2048 GB      | 1128 GB         | 24000 GB              | $40.00            |
+| Nvidia RTX PRO 6000    | 23 vCPU       | 256 GB       | 96 GB           | 475 GB                | $2.75             |
+| 2x Nvidia RTX PRO 6000 | 46 vCPU       | 512 GB       | 192 GB          | 950 GB                | $5.50             |
+| 4x Nvidia RTX PRO 6000 | 92 vCPU       | 1024 GB      | 384 GB          | 1900 GB               | $11.00            |
+| 8x Nvidia RTX PRO 6000 | 184 vCPU      | 2048 GB      | 768 GB          | 3800 GB               | $22.00            |
 
 You can also retrieve available hardware and pricing programmatically via the API at `GET /api/jobs/hardware` or via the CLI:
 
 ```bash
 >>> hf jobs hardware
 ```
+
+### Exposed ports
+
+A Job can [expose one or more ports](./jobs-configuration#expose-ports) to make them reachable from the outside while the Job is running. Exposing one or more ports is billed at a flat rate per Job, in addition to the hardware price:
+
+| **Product**   | **Hourly Price**  |
+|---------------| ----------------- |
+| Exposed ports | $0.01             |
+
+Like hardware, it is billed by the minute, only while the Job is Starting or Running.
 
 ## Manage billing
 
@@ -66,6 +80,33 @@ hf jobs run --namespace my-org-name ...
 ```
 
 In this case the Job runs under the organization account, and you can see it in your organization Jobs page (organization page > settings > Jobs).
+
+### Bill to a resource group
+
+> [!WARNING]
+> This feature is part of the <a href="https://huggingface.co/enterprise">Enterprise</a> plan and above.
+
+If your organization has [Resource Groups](./security-resource-groups) set up, you can attribute job costs to a specific resource group. To do so:
+
+1. You must be a member of the resource group.
+2. Pass the resource group's ID as the `namespace` when running the job.
+
+You can find the resource group's ID in your organization's Resource Groups settings page.
+
+```bash
+hf jobs run --namespace <resource-group-id> ...
+```
+
+In Python:
+
+```python
+>>> from huggingface_hub import run_job
+>>> run_job(
+...     image="python:3.12",
+...     command=["python", "-c", "print('Hello!')"],
+...     namespace="<resource-group-id>",
+... )
+```
 
 ### View current compute usage
 

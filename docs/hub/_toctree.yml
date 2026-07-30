@@ -21,12 +21,16 @@
     title: Advanced Security
   - local: enterprise-tokens-management
     title: Tokens Management
+  - local: enterprise-service-accounts
+    title: Service Accounts
   - local: publisher-analytics
     title: Publisher Analytics
   - local: enterprise-gating-group-collections
     title: Gating Group Collections
   - local: enterprise-network-security
     title: Network Security
+  - local: download-analytics
+    title: Download Analytics
   - local: rate-limits
     title: Rate Limits
   - local: enterprise-blog-articles
@@ -181,6 +185,8 @@
     title: Models Download Stats
   - local: model-release-checklist
     title: Model Release Checklist
+  - local: hardware
+    title: Hardware
   - local: local-apps
     title: Local Apps
   - local: models-faq
@@ -311,6 +317,8 @@
             title: Embed the Dataset Viewer in a webpage
           - local: datasets-viewer-sql-console
             title: "SQL Console"
+  - local: agent-traces
+    title: Agent Traces
   - local: datasets-download-stats
     title: Datasets Download Stats
 
@@ -427,6 +435,8 @@
   sections:
   - local: storage-buckets-access
     title: Access Patterns
+  - local: storage-buckets-s3
+    title: S3 Compatibility
   - local: storage-buckets-integrations
     title: Bucket Integrations
   - local: storage-buckets-security
@@ -448,8 +458,12 @@
     title: Configuration
   - local: jobs-popular-images
     title: Popular Images
+  - local: jobs-serving
+    title: Serve Models
   - local: jobs-examples
     title: Examples & Tutorials
+  - local: jobs-large-datasets
+    title: Process Large Datasets
   - local: jobs-schedule
     title: Schedule Jobs
   - local: jobs-webhooks
@@ -475,6 +489,8 @@
     title: Local Agents with llama.cpp
   - local: agents-libraries
     title: Agent Libraries
+  - local: session-traces-format
+    title: Session Traces Format
 
 - local: other
   title: Other
@@ -496,6 +512,8 @@
     sections:
     - local: security-tokens
       title: User Access Tokens
+    - local: trusted-publishers
+      title: Trusted Publishers (CI/CD)
     - local: security-2fa
       title: Two-Factor Authentication
     - local: security-git-ssh
